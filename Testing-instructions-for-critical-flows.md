@@ -11,5 +11,5 @@ In this test we will make sure that plugin can be uploaded to the test site via 
 4. Once the upload is complete, no errors should appear.
 
 **Expected Result:**
-The zip file should successfully upload to the test site.
+* The zip file should successfully upload to the test site.
 
