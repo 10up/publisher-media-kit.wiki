@@ -55,3 +55,30 @@ Delete the Publisher Media Kit plugin from the test site
 * The plugin is no longer appearing in the list of installed plugins
 
 ----
+## Media Kit Page
+
+### Media Kit Page Creation
+Verify that when plugin is activated,Media Kit Page should be created.
+
+**Test Steps**
+1. Login with test site.
+2. Go to the Pages
+
+**Expected Result:**
+* Media Kit Page should be created and it will be appear in the page list
+
+----
+### Media Kit Page design
+Media Kit Page should be match with visual design.
+
+**Test Steps**
+1. Go to the Media Kit Page
+2. Open Figma design
+3. Compare Media Kit Page design with figma design
+
+**Expected Result:**
+* Rendering and functionality should work as described.
+* Design should match with figma
+* All elements should be rendered with theme CSS
+
+----
