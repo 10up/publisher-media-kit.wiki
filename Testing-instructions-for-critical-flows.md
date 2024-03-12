@@ -1,6 +1,6 @@
 ## Plugin Installation, Activation & Removal
 
-## Upload the plugin zip file
+### ## Upload the plugin zip file
 
 In this test we will make sure that plugin can be uploaded to the test site via a zip file.
 
