@@ -2,6 +2,5 @@
 User Type | Flow Area | Flow Name | Testing Instruction | Status
 -- | -- | -- | -- | --
 | Backend  | Installation  | Plugin Installation, Activation & Removal | [Refer](https://github.com/10up/publisher-media-kit/wiki/Testing-instructions-for-critical-flows#plugin-installation-activation--removal)
-| Backend  | Media Kit Page  |
-
-
+| Backend  | Media Kit Page Setup  | Media Kit Page | [Refer](https://github.com/10up/publisher-media-kit/wiki/Testing-instructions-for-critical-flows#media-kit-page)
+| Backend  | Set of themes | Test plugin against set of default/expected themes to be used
