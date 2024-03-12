@@ -1,6 +1,6 @@
 ## Plugin Installation, Activation & Removal
 
-### Upload the plugin zip file
+### Upload plugin zip file
 
 In this test we will make sure that plugin can be uploaded to the test site via a zip file.
 
@@ -14,7 +14,7 @@ In this test we will make sure that plugin can be uploaded to the test site via 
 * The zip file should successfully upload to the test site.
 
 ----
-### Activate the plugin
+### Activate plugin
 
 Activate the plugin on the test site
 
@@ -28,7 +28,30 @@ Activate the plugin on the test site
 * Media Kit Page should be created under the pages.
 
 ----
+### Deactivate the plugin
 
+Deactivate the Site Kit plugin.
 
+**Test Steps**
+1. Go to Plugins > Installed Plugins within the WordPress dashboard
+2. Browse to the Media Kit plugin and click on the deactivate link
 
+**Expected Result:**
+* The plugin should be deactivated without any error messages.
+* Media Kit Page design will be broken.
 
+----
+### Delete the plugin
+
+Delete the Publisher Media Kit plugin from the test site
+
+**Test Steps**
+1. Go to Plugins > Installed plugins
+2. Browse down to the Publisher Media Kit plugin and click on the delete link
+3. A popup should appear asking you to confirm that you want to delete the plugin. Click Ok.
+
+**Expected Result:**
+* A message should appear 'Publisher Media Kit plugin was successfully deleted.' 
+* The plugin is no longer appearing in the list of installed plugins
+
+----
