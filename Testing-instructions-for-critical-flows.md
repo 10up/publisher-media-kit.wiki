@@ -55,6 +55,7 @@ Delete the Publisher Media Kit plugin from the test site
 * The plugin is no longer appearing in the list of installed plugins
 
 ----
+----
 ## Media Kit Page
 
 ### Media Kit Page Creation
@@ -146,3 +147,135 @@ Verify the customizations like column setting, color, and spacing of column bloc
 * Tab and table blocks should render as described.
 
 -----
+-----
+## Test plugin against set of default/expected themes to be used
+
+### Theme - Twenty Twenty-One
+Verify the media kit page in Theme - Twenty Twenty-One theme
+
+**Test Steps**
+1. Log in as admin of the test site
+2. Go to Appearance > Theme > Active Theme - Twenty Twenty-One theme
+3. Open frontend of media kit page
+
+**Expected Result:**
+* Page design and functionality should be working as expected.
+----
+### Newspack theme
+Verify the media kit page in Newspack theme
+
+**Test Steps**
+1. Log in as admin of the test site
+2. Go to Appearance > Theme > Active Newspack theme
+3. Open frontend of media kit page
+
+**Expected Result:**
+* Page design and functionality should be working as expected.
+
+----
+### Newspack: Joseph
+Verify the media kit page in Newspack: Joseph theme
+
+**Test Steps**
+1. Log in as admin of the test site
+2. Go to Appearance > Theme > Active Newspack: Joseph theme
+3. Open frontend of media kit page
+
+**Expected Result:**
+* Page design and functionality should be working as expected.
+
+---
+### Newspack: Katharine
+Verify the media kit page in Newspack: Katharine theme
+
+**Test Steps**
+1. Log in as admin of the test site
+2. Go to Appearance > Theme > Active Newspack: Katharine theme
+3. Open frontend of media kit page
+
+**Expected Result:**
+* Page design and functionality should be working as expected.
+
+----
+### Newspack: Nelson
+Verify the media kit page in Newspack: Nelson theme
+
+**Test Steps**
+1. Log in as admin of the test site
+2. Go to Appearance > Theme > Active Newspack: Nelson theme
+3. Open frontend of media kit page
+
+**Expected Result:**
+* Page design and functionality should be working as expected.
+
+-----
+### Newspack: Sacha
+Verify the media kit page in Newspack: Sacha theme
+
+**Test Steps**
+1. Log in as admin of the test site
+2. Go to Appearance > Theme > Active Newspack: Sacha theme
+3. Open frontend of media kit page
+
+**Expected Result:**
+* Page design and functionality should be working as expected.
+
+----
+### Newspack: Scott
+Verify the media kit page in Newspack: Scott theme
+
+**Test Steps**
+1. Log in as admin of the test site
+2. Go to Appearance > Theme > Active Newspack: Scott theme
+3. Open frontend of media kit page
+
+**Expected Result:**
+* Page design and functionality should be working as expected.
+
+----
+----
+## Browser /Device compatibility of media kit page.
+
+### Verify the media kit page supported desktop browsers.
+Media kit page should be supported all desktop browsers.
+
+**Test Steps**
+1. In Google Chrome, View all element should be render properly
+2. Repeat in Edge
+3. Repeat in FireFox
+4. Repeat in Safari
+
+**Expected Result:**
+* Media kit page displays without any rendering issues.
+
+---
+### Verify the media kit page in supported mobile browsers.
+
+Media kit page should be supported all mobile browsers.
+
+**Test Steps**
+1. In Google Chrome (mobile iOS), View all element should be render properly
+2. Repeat in Safari (mobile iOS)
+3. Repeat in Google Chrome (mobile Android).
+
+**Expected Result:**
+* Media kit page displays without any rendering issues.
+
+----
+### Verify the media kit page supported in all tablet browsers.
+
+Media kit page should be supported all tablet browsers.
+
+**Test Steps**
+1. In Google Chrome (iPAD,iOS), View all element should be render properly
+2. In Google Chrome, (Tablet ,Android)
+3. Repeat in Edge
+4. Repeat in FireFox
+5. Repeat in Safari (iPAD,iOS)
+
+**Expected Result:**
+* Media kit page displays without any rendering issues.
+
+
+
+
