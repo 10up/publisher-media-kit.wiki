@@ -82,3 +82,67 @@ Media Kit Page should be match with visual design.
 * All elements should be rendered with theme CSS
 
 ----
+### Media Kit Page data update
+Verify that admin user can update the data.
+
+**Test Steps**
+1. Login with test site admin.
+2. Go to the Media Kit Page
+3. Update the preloaded data
+
+**Expected Result:**
+* Data should be updated successfully on admin and updated data should be rendered properly on frontend side.
+
+----
+### Cover Block Customisations
+Verify the customisations like spacing, dimensions, media settings, and overlays of cover block.
+
+**Test Steps**
+1. Login with test site admin.
+2. Go to the Media Kit Page
+3. Change the spacing,dimensions,media settings, and overlays of the cover block.
+
+**Expected Result:**
+* Cover Block functionality and image rendering should work as updated changes.
+
+----
+### Audience Profiles (column) block customization
+Verify the customizations like column setting, color, and spacing of column block.
+
+**Test Steps**
+1. Login with test site admin.
+2. Go to the Media Kit Page
+3. Change the spacing,dimensions,media settings, and overlays of the Audience Profiles (column) block.
+
+**Expected Result:**
+* Audience Profiles (column block) functionality and image rendering should work as updated changes.
+
+----
+### "Why you should choose digital" Block Customizations
+*  Verify the customizations like spacing, dimensions, and color of column block.
+* Verify the button block customizations
+
+**Test Steps**
+1. Login with test site admin.
+2. Go to the Media Kit Page
+3. Change the spacing,dimensions, color of the column block.
+
+**Expected Result:**
+* Column Block functionality and image rendering should work as updated changes.
+* User can customize button and it should render accordingly.
+
+----
+### Verify the tab and table customization
+* Check the customizations of tab block which are used in Digital Ad Specs, Our Packages, Our Rates sections.
+* Check the customizations of table block which are used in Digital Ad Specs, Our Packages, Our Rates sections.
+
+**Test Steps**
+1. Login with test site admin.
+2. Go to the Media Kit Page
+3. Change setting of  the Orientation Options of tab blocks
+4. Change setting of the style and table setting of table blocks.
+
+**Expected Result:**
+* Tab and table blocks should render as described.
+
+-----
